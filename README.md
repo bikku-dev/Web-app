@@ -42,16 +42,6 @@ Double-click `run_app.bat` inside `d:\Client 1\php code`. It checks MySQL, start
 
 ---
 
-## 🔑 Demo Login Credentials
-
-| Role | Mobile Number | Password | Quick Login in UI |
-|---|---|---|---|
-| **System Administrator / Manager** | `9999999999` | `password123` | Click "Admin Demo" button |
-| **Field Engineer (Kishan Patel)** | `9876543210` | `password123` | Click "Engineer Demo" button |
-| **Field Engineer (Rahul Sharma)** | `9825098250` | `password123` | Manual input |
-| **Field Engineer (Amit Varma)** | `9898098980` | `password123` | Manual input |
-
----
 
 ## 📦 Implemented Functional Modules (PRD Coverage)
 
